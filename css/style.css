@@ -1,0 +1,237 @@
+
+:root {
+  --azul-principal: #0A58FF;
+  --azul-escuro: #002B80;
+  --azul-claro: #e8f1ff;
+  --branco: #ffffff;
+  --cinza: #4b5563;
+  --cinza-claro: #e5e7eb;
+  --sombra: rgba(0, 0, 0, 0.08);
+  --radius: 14px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', Arial, sans-serif;
+  background: var(--azul-claro);
+  color: var(--cinza);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1, h2 {
+  color: var(--azul-escuro);
+  text-align: center;
+  font-weight: 700;
+}
+
+header {
+  width: 100%;
+  background: var(--branco);
+  padding: 18px 28px;
+  box-shadow: 0 4px 20px var(--sombra);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 28px;
+  margin: 0;
+  color: var(--azul-principal);
+  font-weight: 800;
+}
+
+header nav {
+  display: flex;
+  gap: 25px;
+}
+
+header nav a {
+  font-weight: 600;
+  color: var(--azul-escuro);
+  text-decoration: none;
+  transition: 0.3s;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+}
+
+header nav a:hover {
+  border-bottom: 2px solid var(--azul-principal);
+}
+
+.dashboard-container {
+  text-align: center;
+  max-width: 650px;
+  width: 95%;
+  margin-top: 30px;
+}
+
+.dash-card {
+  background: var(--branco);
+  padding: 40px 30px;
+  border-radius: var(--radius);
+  box-shadow: 0 8px 20px var(--sombra);
+  animation: fadeIn 0.4s ease;
+}
+
+.dash-title {
+  font-size: 30px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  color: var(--azul-escuro);
+}
+
+.dash-card p {
+  font-size: 16px;
+  color: var(--cinza);
+  margin-bottom: 25px;
+}
+
+.dash-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.btn {
+  padding: 16px;
+  border-radius: var(--radius);
+  font-size: 17px;
+  text-decoration: none;
+  font-weight: 700;
+  display: block;
+  transition: 0.25s;
+  text-align: center;
+}
+
+.primary {
+  background: var(--azul-principal);
+  color: white;
+  box-shadow: 0 4px 14px rgba(10, 88, 255, 0.4);
+}
+
+.primary:hover {
+  background: var(--azul-escuro);
+}
+
+
+.secondary {
+  background: var(--branco);
+  border: 2px solid var(--azul-principal);
+  color: var(--azul-principal);
+}
+
+.secondary:hover {
+  background: var(--azul-principal);
+  color: white;
+}
+
+
+.danger {
+  background: #ff3e3e;
+  color: white;
+}
+
+.danger:hover {
+  background: #c52323;
+}
+
+form {
+  background: var(--branco);
+  padding: 30px;
+  border-radius: var(--radius);
+  box-shadow: 0 6px 18px var(--sombra);
+  max-width: 450px;
+  width: 90%;
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+label {
+  font-weight: 600;
+  color: var(--azul-escuro);
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid var(--cinza-claro);
+  border-radius: var(--radius);
+  transition: 0.3s;
+  font-size: 15px;
+}
+
+input:focus,
+textarea:focus {
+  border-color: var(--azul-principal);
+  outline: none;
+}
+
+
+button {
+  background: var(--azul-principal);
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: var(--azul-escuro);
+}
+
+table {
+  width: 95%;
+  max-width: 900px;
+  margin: 30px auto;
+  border-collapse: collapse;
+  background: var(--branco);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 6px 20px var(--sombra);
+  animation: fadeIn 0.4s ease;
+}
+
+thead {
+  background: var(--azul-principal);
+  color: white;
+}
+
+thead th {
+  padding: 14px;
+  font-size: 15px;
+}
+
+tbody tr {
+  border-bottom: 1px solid var(--cinza-claro);
+}
+
+tbody tr:nth-child(even) {
+  background: var(--azul-claro);
+}
+
+tbody td {
+  padding: 12px 14px;
+  color: var(--cinza);
+  font-weight: 500;
+}
+
+tbody td a {
+  color: var(--azul-principal);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
